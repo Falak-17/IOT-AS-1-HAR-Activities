@@ -1,0 +1,14 @@
+LSTM - trained on UCI train - tested on UCI test
+
+                    precision    recall  f1-score   support
+
+           walking       0.96      0.93      0.95       496
+  walking_upstairs       0.93      0.93      0.93       471
+walking_downstairs       0.81      0.97      0.89       420
+           sitting       0.82      0.77      0.79       491
+          standing       0.83      0.82      0.82       532
+            laying       1.00      0.95      0.97       537
+
+          accuracy                           0.89      2947
+         macro avg       0.89      0.89      0.89      2947
+      weighted avg       0.89      0.89      0.89      2947

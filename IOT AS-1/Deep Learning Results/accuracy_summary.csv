@@ -1,0 +1,9 @@
+experiment,model,tested_on,accuracy,macro_F1,windows
+A,CNN,UCI test,0.922,0.9224,2947
+B,CNN,Our group,0.5072,0.3751,2654
+A,LSTM,UCI test,0.8921,0.8917,2947
+B,LSTM,Our group,0.402,0.364,2654
+C,CNN,Our group (left-out person),0.9774,0.9775,2654
+C,LSTM,Our group (left-out person),0.9785,0.9784,2654
+D,CNN,Our group (left-out person),0.9951,0.9951,2654
+D,LSTM,Our group (left-out person),0.8395,0.8322,2654
